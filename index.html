@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lazuardi Cookies</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Lazuardi Cookies</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">Tentang</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#products">Produk</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#service">Layanan</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+     <section id="home" class="py-5"></section>
+    <section class="hero d-flex align-items-center text-center">
+        <div class="container">
+            <h1>Kue Lezat, Dibuat dengan Cinta</h1>
+            <p class="lead">homemade bakery sejak 2006 • Fresh • Halal • Berkualitas</p>
+            <a href="#products" class="btn btn-danger btn-lg mt-3">Lihat Produk</a>
+        </div>
+    </section>
+
+    <section id="about" class="py-5">
+        <div class="container text-center">
+            <h2 class="section-title mb-4">Tentang Kami</h2>
+            <p class="text-muted">
+                Lazuardy Cookies adalah perusahaan kue yang berfokus pada kualitas, rasa,
+                dan tampilan premium. Kami menggunakan bahan pilihan terbaik
+                dan dibuat secara rumahan.
+            </p>
+        </div>
+    </section>
+
+    <section id="products" class="py-5 bg-pink">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Produk Unggulan</h2>
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="card product-card shadow-sm">
+                        <img src="img/product.jpeg" class="card-img-top"
+                            alt="">
+                        <div class="card-body text-center">
+                            <h5>Stick coklat</h5>
+                            <p class="text-muted">Renyah & coklat premium</p>
+                            <span class="fw-bold">Rp 48.000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card product-card shadow-sm">
+                        <img src="img/putri saalju.jpeg" class="card-img-top"
+                            alt="">
+                        <div class="card-body text-center">
+                            <h5>Putri salju</h5>
+                            <p class="text-muted">dibuat dengan kacang mede yg bikin nagih </p>
+                            <span class="fw-bold">Rp 43.000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card product-card shadow-sm">
+                        <img src="img/semprit.jpeg" class="card-img-top"
+                            alt="">
+                        <div class="card-body text-center">
+                            <h5>Semprit warna</h5>
+                            <p class="text-muted">Cocok untuk ngemil dan chocochip warna warni yg menarik</p>
+                            <span class="fw-bold">Rp 40.000</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+  <section id="service" class="py-5">
+    <div class="container text-center">
+        <h2 class="section-title mb-4">Layanan Pembelian</h2>
+        <p class="text-muted mb-4">
+            Pesan kue favoritmu dengan mudah melalui layanan berikut
+        </p>
+
+        <div class="d-flex justify-content-center gap-4">
+            
+            <a href="https://wa.me/6281312471303" target="_blank" class="service-icon whatsapp">
+                <i class="bi bi-whatsapp"></i>
+                <p>WhatsApp</p>
+            </a>
+
+            
+            <a href="https://instagram.com/walina_lazuardi.cookies" target="_blank" class="service-icon instagram">
+                <i class="bi bi-instagram"></i>
+                <p>Instagram</p>
+            </a>
+        </div>
+    </div>
+</section>
+
+
+    <section id="contact" class="py-5 bg-dark text-white">
+        <div class="container">
+            <h2 class="section-title text-center mb-4 text-white">Berikan Ulasan</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <form id="contactForm">
+    <input type="text" class="form-control mb-3" name="nama" placeholder="Nama" required>
+    <input type="email" class="form-control mb-3" name="email" placeholder="Email" required>
+    <textarea class="form-control mb-3" name="pesan" rows="4" placeholder="Pesan" required></textarea>
+    <button type="submit" class="btn btn-danger w-100">Kirim Pesan</button>
+                      </form>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

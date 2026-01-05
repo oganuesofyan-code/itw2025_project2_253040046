@@ -1,0 +1,54 @@
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.hero {
+  background: linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)),
+    url(img/bacground.jpeg) center/cover;
+  height: 100vh;
+  color: rgb(228, 231, 228);
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 600;
+}
+
+.section-title {
+  font-weight: 600;
+  color: #2b8d0b;
+}
+
+.bg-pink {
+  background-color: #fcfdfc;
+}
+
+.product-card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.service-icon {
+    text-decoration: none;
+    color: #333;
+    font-size: 3rem;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.service-icon p {
+    font-size: 1rem;
+    margin-top: 8px;
+}
+
+.service-icon:hover {
+    transform: scale(1.1);
+}
+
+
+.service-icon.whatsapp {
+    color: #05b413;
+}
+
+.service-icon.instagram {
+    color: #E1306C;
+}
